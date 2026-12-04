@@ -1,0 +1,53 @@
+---
+title: "Больше рекламы за тот же бюджет — акция 1+1 на ИнфоХит!"
+preheader: "Выбирайте формат, а мы удвоим размещение."
+bodyClass: bg-gray-100
+---
+
+<extends src="src/layouts/ih-main.html">
+  <block name="template">
+    <component src="src/components/img-block-without-link.html" locals='{
+    "src" : "https://info-hit.ru/include/images/letter/2026-12-03-promo-1.png"
+    }'></component>
+    <tr>
+      <td class="bg-white text-gray-800 text-base text-left px-48 pt-24 sm:p-24 pb-0 leading-24 rounded">
+        <p class="text-xl"><strong>Добрый день!</strong></p>
+        <p>Новогодние каникулы близко, но&nbsp;это не&nbsp;повод для спада продаж в&nbsp;онлайн-школах!</p>
+         <p class="text-base bg-blue-100 py-16 px-24">Мы&nbsp;запускаем <b>акцию «1+1»</b>, чтобы вы&nbsp;обеспечили себе поток учеников на&nbsp;ближайшие месяцы без переплат.</p>
+        <p><b>Как это работает →</b></p>
+        <p>Оплачиваете ЛЮБОЙ рекламный формат на&nbsp;ИнфоХит в&nbsp;декабре → мы&nbsp;дарим вам точно такой&nbsp;же в&nbsp;январе <b>БЕСПЛАТНО</b>!</p>
+        <p><b>В&nbsp;чем выгода →</b></p>
+        <p>Вы&nbsp;продвигаете курсы в&nbsp;два раза дольше, но&nbsp;не&nbsp;увеличиваете рекламный бюджет. Больше времени на&nbsp;продвижение&nbsp;— больше возможностей привлечь потенциальных учеников.</p>
+        <p>Акция распространяется на&nbsp;ВСЕ рекламные услуги ИнфоХит: отдельные форматы и&nbsp;пакетные предложения.</p>
+        <p><b>Что можно удвоить:</b></p>
+        <ul>
+          <li class="mb-10"><b>ТОП-позиции</b>&nbsp;— ваши курсы всегда будут на&nbsp;виду.</li>
+          <li class="mb-10"><b>Партнерский драйв</b>&nbsp;— дополнительный трафик благодаря партнерским рекомендациям.</li>
+          <li class="mb-10"><b>Баннеры и&nbsp;слайд</b>&nbsp;— максимальный охват на&nbsp;главных страницах нашего маркетплейса.</li>
+          <li class="mb-10"><b>Пакетные предложения</b>&nbsp;— лучшие маркетинговые инструменты ИнфоХит с&nbsp;высокой эффективностью в&nbsp;одном комплексе.</li>
+        </ul>
+        <p>Покупая одну из&nbsp;этих опций сейчас, вы&nbsp;получаете больше: </p>
+        <ul>
+          <li class="mb-10">трафика на&nbsp;свои страницы;</li>
+          <li class="mb-10">лояльной аудитории;</li>
+          <li class="mb-10">лидов в&nbsp;свои воронки.</li>
+        </ul>
+        <p>Практика показывает, что январь&nbsp;— один из&nbsp;самых посещаемых месяцев на&nbsp;ИнфоХит. Используйте этот период, чтобы привлечь заинтересованных учеников и&nbsp;охватить больше потенциальных клиентов без увеличения рекламных расходов.</p>
+        <p><i>Успевайте успевать&nbsp;— количество мест ограничено!</i></p>
+        <p class="mb-24">Чтобы забронировать лучшие даты, пишите в&nbsp;тг-бот <a href="https://t.me/ih_school_support_bot" target="_blank"><b>@ih_school_support_bot</b></a>. Менеджер поможет выбрать подходящую услугу и&nbsp;ответит на&nbsp;все вопросы.</p>
+        <component src="src/components/button.html" locals='{
+          "link" : "https://t.me/ih_school_support_bot",
+          "text" : "Удвоить рекламу своих курсов",
+          "color" : "bg-green-600",
+          "hover_color" : "bg-green-700"
+        }'></component>
+        <component src="src/components/gray-line.html"></component>
+        <p class="text-base mb-36">С уважением,<br>команда ИнфоХит!</p>
+      </td>
+    </tr>
+    <tr>
+      <td class="h-32 sm:h-24"></td>
+    </tr>
+    <component src="src/components/footer.html"></component>
+  </block>
+</extends>

@@ -1,0 +1,44 @@
+---
+title: "Адвент-календарь с подарками для бизнеса от DiveChat, «Булавы» и других партнеров"
+preheader: "Открывайте письмо и забирайте полезные материалы для роста в 2027 году!"
+bodyClass: bg-gray-100
+---
+
+<extends src="src/layouts/ih-main.html">
+  <block name="template">
+    <component src="src/components/img-block-without-link.html" locals='{
+    "src" : "https://info-hit.ru/include/images/letter/2026-11-30-divachat.png"
+    }'></component>
+    <tr>
+      <td class="bg-white text-gray-800 text-base text-left px-48 pt-24 sm:p-24 pb-0 leading-24 rounded">
+        <p class="text-xl"><strong>Добрый день!</strong></p>
+        <p>Декабрь&nbsp;— время подарков и&nbsp;полезных перемен для бизнеса!</p>
+        <p><i>Реклама приводит посетителей, но&nbsp;заявок получаете меньше, чем ожидали?</i></p>
+        <p><i>Клиенты задают вопросы о&nbsp;курсе или услуге, а&nbsp;команда не&nbsp;всегда успевает ответить?</i></p>
+        <p>Чтобы разобраться в&nbsp;этих задачах, полезно посмотреть на&nbsp;весь путь покупателя: от&nbsp;объявления до&nbsp;общения с&nbsp;менеджером.</p>
+        <p class="text-base bg-purple-200 py-16 px-24">Команда DiveChat, онлайн-чата с&nbsp;ИИ-оператором для&nbsp;бизнеса, подготовила адвент-календарь с&nbsp;подарками для предпринимателей, маркетологов, авторов курсов и&nbsp;онлайн-школ.</p>
+        <p><b>Среди подарков:</b></p>
+        <ul>
+          <li class="mb-10"><b>14&nbsp;дней бесплатного доступа к&nbsp;DiveChat</b>. Возможность попробовать онлайн-чат и&nbsp;ИИ-оператора для ответов на&nbsp;вопросы посетителей сайта и&nbsp;помощи менеджерам.</li>
+          <li class="mb-10"><b>Бесплатный аудит сайта и&nbsp;«Яндекс.Директа» от&nbsp;студии «Булава»</b>. Специалисты проверят действующие кампании, поисковые запросы и&nbsp;объявления, сопоставят обещания рекламы с&nbsp;предложением на&nbsp;сайте и&nbsp;оценят удобство сайта с&nbsp;телефона. По&nbsp;итогам получите список правок в&nbsp;порядке приоритета&nbsp;— с&nbsp;чего начать, чтобы устранить препятствия на&nbsp;пути к&nbsp;заявке.</li>
+        </ul>
+        <p>С&nbsp;<b>1&nbsp;по&nbsp;15&nbsp;декабря</b> каждый день <b>в&nbsp;11:00 по&nbsp;Москве</b> в&nbsp;боте будет открываться новый подарок. В&nbsp;подборке также будут полезные материалы и&nbsp;бонусы других партнеров.</p>
+        <p>Присоединиться можно после старта: предыдущие подарки тоже останутся доступными. Условия каждого предложения указаны в&nbsp;его описании.</p>
+        <p class="mb-24">Для участия откройте телеграм-бот DiveAdvent по&nbsp;кнопке ниже и&nbsp;нажмите «Хочу адвент-календарь».</p>
+        <component src="src/components/button.html" locals='{
+          "link" : "https://t.me/DiveAdventBot",
+          "text" : "Открыть DiveAdvent",
+          "color" : "bg-blue-500",
+          "hover_color" : "bg-blue-600"
+          }'></component>
+        <p class="mt-24"><i>*Реклама</i></p>
+        <component src="src/components/gray-line.html"></component>
+        <p class="text-base mb-36">С уважением,<br>команда ИнфоХит!</p>
+      </td>
+    </tr>
+    <tr>
+      <td class="h-32 sm:h-24"></td>
+    </tr>
+    <component src="src/components/footer.html"></component>
+  </block>
+</extends>
